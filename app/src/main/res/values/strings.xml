@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AC2MOBB</string>
+
+    <string-array name="tipos">
+        <item>Filme</item>
+        <item>Série</item>
+        <item>Documentário</item>
+    </string-array>
+
+    <string-array name="generos">
+        <item>Ação</item>
+        <item>Drama</item>
+        <item>Comédia</item>
+        <item>Terror</item>
+    </string-array>
+</resources>
